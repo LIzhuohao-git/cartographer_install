@@ -1,0 +1,334 @@
+Package: libabsl-dev
+Source: abseil
+Version: 0~20210324.2-2ubuntu0.3
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 5327
+Depends: libabsl20210324 (= 0~20210324.2-2ubuntu0.3)
+Recommends: cmake (>= 2.6) | pkg-config, g++ (>= 5.1)
+Filename: ./libabsl-dev_0~20210324.2-2ubuntu0.3_arm64.deb
+Size: 917640
+MD5sum: 8a9d167f28eb6791250a8b6c4831bb23
+SHA1: 048fa414c47ee680b756ca918aca066656ba1d88
+SHA256: 843754b3ff114306161252ddc9f912394ae097b798f80909be5eaf6e270f25f0
+Section: libdevel
+Priority: optional
+Multi-Arch: same
+Homepage: https://abseil.io/
+Description: extensions to the C++ standard library (development files)
+ Abseil is an open-source collection of C++ library code designed to augment the
+ C++ standard library. The Abseil library code is collected from Google's C++
+ codebase and has been extensively tested and used in production. In some cases,
+ Abseil provides pieces missing from the C++ standard; in others, Abseil
+ provides alternatives to the standard for special needs.
+ .
+ This package contains header files and other data necessary for developing with
+ Abseil.
+Original-Maintainer: Benjamin Barenblat <bbaren@debian.org>
+
+Package: libabsl20210324
+Source: abseil
+Version: 0~20210324.2-2ubuntu0.3
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 1461
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.5), libstdc++6 (>= 11)
+Filename: ./libabsl20210324_0~20210324.2-2ubuntu0.3_arm64.deb
+Size: 376522
+MD5sum: 852a247b8e75c99d4cd571848aab33bc
+SHA1: 59b23f047b9afccd07f564ed09375ee1cbe6ac20
+SHA256: df7df774607062b0bddff798cfbe0cf342d61fbdf66b25f7846d42d50bc7a589
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://abseil.io/
+Description: extensions to the C++ standard library
+ Abseil is an open-source collection of C++ library code designed to augment the
+ C++ standard library. The Abseil library code is collected from Google's C++
+ codebase and has been extensively tested and used in production. In some cases,
+ Abseil provides pieces missing from the C++ standard; in others, Abseil
+ provides alternatives to the standard for special needs.
+ .
+ This package contains Abseil's shared libraries.
+Original-Maintainer: Benjamin Barenblat <bbaren@debian.org>
+
+Package: libprotobuf-dev
+Source: protobuf
+Version: 3.12.4-1ubuntu7.22.04.6
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 11088
+Depends: zlib1g-dev, libprotobuf23 (= 3.12.4-1ubuntu7.22.04.6), libprotobuf-lite23 (= 3.12.4-1ubuntu7.22.04.6)
+Breaks: protobuf-compiler (>> 3.12.4-1ubuntu7.22.04.6), protobuf-compiler (<< 3.12.4-1ubuntu7.22.04.6)
+Provides: protobuf-api-23-0
+Filename: ./libprotobuf-dev_3.12.4-1ubuntu7.22.04.6_arm64.deb
+Size: 1327618
+MD5sum: 337769687e2f04c4e66dc707b4688dcc
+SHA1: ac78c31beb7b6c18ceb1d0ee6eac399b9deebc83
+SHA256: d85a4b69657652c2c169a78633ee4eab66701989c4ae6412c5684374fcca4a2e
+Section: libdevel
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/google/protobuf/
+Description: protocol buffers C++ library (development files) and proto files
+ Protocol buffers are a flexible, efficient, automated mechanism for
+ serializing structured data - similar to XML, but smaller, faster, and
+ simpler. You define how you want your data to be structured once, then you can
+ use special generated source code to easily write and read your structured
+ data to and from a variety of data streams and using a variety of languages.
+ You can even update your data structure without breaking deployed programs
+ that are compiled against the "old" format.
+ .
+ Google uses Protocol Buffers for almost all of its internal RPC protocols and
+ file formats.
+ .
+ This package contains the development headers and static libraries needed for
+ writing C++ applications. Includes well known proto type files.
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+
+Package: libprotobuf-lite23
+Source: protobuf
+Version: 3.12.4-1ubuntu7.22.04.6
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 683
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11)
+Filename: ./libprotobuf-lite23_3.12.4-1ubuntu7.22.04.6_arm64.deb
+Size: 191456
+MD5sum: 6ef71f57285a81c8d6c928d26bfff9b6
+SHA1: 148c961d8bbaa0f48fb75b8725352fdd104ded5f
+SHA256: 01c7e0185a930c186aa3119b7736ab9a2fcdce0b92beecffc4a5a66a3ec582b4
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/google/protobuf/
+Description: protocol buffers C++ library (lite version)
+ Protocol buffers are a flexible, efficient, automated mechanism for
+ serializing structured data - similar to XML, but smaller, faster, and
+ simpler. You define how you want your data to be structured once, then you can
+ use special generated source code to easily write and read your structured
+ data to and from a variety of data streams and using a variety of languages.
+ You can even update your data structure without breaking deployed programs
+ that are compiled against the "old" format.
+ .
+ Google uses Protocol Buffers for almost all of its internal RPC protocols and
+ file formats.
+ .
+ This package contains the runtime library needed for C++ applications whose
+ message definitions have the "lite runtime" optimization setting.
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+
+Package: libprotobuf23
+Source: protobuf
+Version: 3.12.4-1ubuntu7.22.04.6
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 2663
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4)
+Breaks: cura-engine (<< 1:3.3.0-2.1+b1), libarcus3 (<< 3.3.0-2)
+Filename: ./libprotobuf23_3.12.4-1ubuntu7.22.04.6_arm64.deb
+Size: 809694
+MD5sum: 828ea4aea2fe701d6f5a7c258c36ae59
+SHA1: 2d037d1612590d25e27361092adf44a4caa98341
+SHA256: e54102d2711cb31c8606ffb031dbb32e568810cbdc6a2aae02af3f51c9e94053
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/google/protobuf/
+Description: protocol buffers C++ library
+ Protocol buffers are a flexible, efficient, automated mechanism for
+ serializing structured data - similar to XML, but smaller, faster, and
+ simpler. You define how you want your data to be structured once, then you can
+ use special generated source code to easily write and read your structured
+ data to and from a variety of data streams and using a variety of languages.
+ You can even update your data structure without breaking deployed programs
+ that are compiled against the "old" format.
+ .
+ Google uses Protocol Buffers for almost all of its internal RPC protocols and
+ file formats.
+ .
+ This package contains the runtime library needed for C++ applications.
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+
+Package: libprotoc-dev
+Source: protobuf
+Version: 3.12.4-1ubuntu7.22.04.6
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 6164
+Depends: libprotoc23 (= 3.12.4-1ubuntu7.22.04.6), libprotobuf-dev (= 3.12.4-1ubuntu7.22.04.6)
+Breaks: libprotobuf-dev (<< 2.1.0)
+Replaces: libprotobuf-dev (<< 2.1.0)
+Filename: ./libprotoc-dev_3.12.4-1ubuntu7.22.04.6_arm64.deb
+Size: 957948
+MD5sum: 2beed4d58de0af781bde3e3279757bf2
+SHA1: 233bf3677fc41527dee5de207a61f39188fb2630
+SHA256: 2ced2c19d708a17336b264bb64f04e774ed116c41ce4b9f48029c2084bf8b657
+Section: libdevel
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/google/protobuf/
+Description: protocol buffers compiler library (development files)
+ Protocol buffers are a flexible, efficient, automated mechanism for
+ serializing structured data - similar to XML, but smaller, faster, and
+ simpler. You define how you want your data to be structured once, then you can
+ use special generated source code to easily write and read your structured
+ data to and from a variety of data streams and using a variety of languages.
+ You can even update your data structure without breaking deployed programs
+ that are compiled against the "old" format.
+ .
+ Google uses Protocol Buffers for almost all of its internal RPC protocols and
+ file formats.
+ .
+ This package contains the development headers and static library needed for
+ writing protobuf compilers.
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+
+Package: libprotoc23
+Source: protobuf
+Version: 3.12.4-1ubuntu7.22.04.6
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 2006
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libprotobuf23 (>= 3.12.4), libstdc++6 (>= 11)
+Filename: ./libprotoc23_3.12.4-1ubuntu7.22.04.6_arm64.deb
+Size: 609872
+MD5sum: 1d6662dd38fc220c3691d4b4dd365373
+SHA1: 7f6905afb64c1c5b8aabb8064c2d13710938a15c
+SHA256: 2abf9f69fba776627ee37cff390db4467ecc3b24ec2e7650c946328fbddc7ec0
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://github.com/google/protobuf/
+Description: protocol buffers compiler library
+ Protocol buffers are a flexible, efficient, automated mechanism for
+ serializing structured data - similar to XML, but smaller, faster, and
+ simpler. You define how you want your data to be structured once, then you can
+ use special generated source code to easily write and read your structured
+ data to and from a variety of data streams and using a variety of languages.
+ You can even update your data structure without breaking deployed programs
+ that are compiled against the "old" format.
+ .
+ Google uses Protocol Buffers for almost all of its internal RPC protocols and
+ file formats.
+ .
+ This package contains the runtime library needed for the protocol buffer
+ compiler.
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+
+Package: protobuf-compiler
+Source: protobuf
+Version: 3.12.4-1ubuntu7.22.04.6
+Architecture: arm64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 106
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libprotoc23 (= 3.12.4-1ubuntu7.22.04.6), libstdc++6 (>= 5.2)
+Recommends: libprotobuf-dev
+Suggests: protobuf-mode-el
+Filename: ./protobuf-compiler_3.12.4-1ubuntu7.22.04.6_arm64.deb
+Size: 28948
+MD5sum: 78220d7f7ad6e2e3de8cf2cf33343c1d
+SHA1: 40c72eb5ec525e64c3ecc767a9669714def664f0
+SHA256: d9f9c2a6cf1d6c55fcec0c9c9826f779ec11afe23c6503ceb711480cb08f2bec
+Section: devel
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://github.com/google/protobuf/
+Description: compiler for protocol buffer definition files
+ Protocol buffers are a flexible, efficient, automated mechanism for
+ serializing structured data - similar to XML, but smaller, faster, and
+ simpler. You define how you want your data to be structured once, then you can
+ use special generated source code to easily write and read your structured
+ data to and from a variety of data streams and using a variety of languages.
+ You can even update your data structure without breaking deployed programs
+ that are compiled against the "old" format.
+ .
+ Google uses Protocol Buffers for almost all of its internal RPC protocols and
+ file formats.
+ .
+ This package contains the protocol buffer compiler that is used for
+ translating from .proto files (containing the definitions) to the language
+ binding for the supported languages.
+Original-Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+
+Package: ros-humble-cartographer
+Version: 2.0.9004-1jammy.20261028.003607
+Architecture: arm64
+Maintainer: Chris Lalancette <clalancette@openrobotics.org>
+Installed-Size: 12490
+Depends: libabsl20210324 (>= 0~20210324.2-1), libboost-iostreams1.74.0 (>= 1.74.0), libc6 (>= 2.34), libceres2 (>= 2.0.0+dfsg1), libgcc-s1 (>= 3.3.1), libgflags2.2 (>= 2.2.2), libgoogle-glog0v5 (>= 0.5.0+really0.4.0), liblua5.2-0 (>= 5.2.4), libprotobuf23 (>= 3.12.4), libstdc++6 (>= 11), libabsl-dev, libboost-iostreams-dev, libcairo2-dev, libceres-dev, libeigen3-dev, libgflags-dev, libgoogle-glog-dev, liblua5.2-dev, libprotobuf-dev, libprotoc-dev, protobuf-compiler, ros-humble-ros-workspace
+Filename: ./ros-humble-cartographer_2.0.9004-1jammy.20261028.003607_arm64.deb
+Size: 1651352
+MD5sum: a4910d54dc166be1076d71b44028dc46
+SHA1: 7ee6c96bcbf4a677d6052e635529f9184d70925e
+SHA256: 7f7408b249b16308d9810a871ca3dc3dc8adaef72eb180377a97a81c64c57f23
+Section: misc
+Priority: optional
+Homepage: https://github.com/cartographer-project/cartographer
+Description: Cartographer is a system that provides real-time simultaneous localization and mapping (SLAM) in 2D and 3D across multiple platforms and sensor configurations.
+
+Package: ros-humble-cartographer-ros
+Version: 2.0.9002-1jammy.20261106.194934
+Architecture: arm64
+Maintainer: Chris Lalancette <clalancette@openrobotics.org>
+Installed-Size: 21043
+Depends: libabsl20210324 (>= 0~20210324.2-1), libboost-iostreams1.74.0 (>= 1.74.0), libc6 (>= 2.35), libcairo2 (>= 1.6.0), libceres2 (>= 2.0.0+dfsg1), libgcc-s1 (>= 3.3.1), libgflags2.2 (>= 2.2.2), libgoogle-glog0v5 (>= 0.5.0+really0.4.0), liblua5.2-0 (>= 5.2.4), libpcl-common1.12 (>= 1.12.1+dfsg), libprotobuf23 (>= 3.12.4), libstdc++6 (>= 11), libabsl-dev, libeigen3-dev, libgflags-dev, libgoogle-glog-dev, libpcl-dev, ros-humble-builtin-interfaces, ros-humble-cartographer, ros-humble-cartographer-ros-msgs, ros-humble-geometry-msgs, ros-humble-launch, ros-humble-nav-msgs, ros-humble-pcl-conversions, ros-humble-rclcpp, ros-humble-robot-state-publisher, ros-humble-rosbag2-cpp, ros-humble-rosbag2-storage, ros-humble-sensor-msgs, ros-humble-std-msgs, ros-humble-tf2, ros-humble-tf2-eigen, ros-humble-tf2-msgs, ros-humble-tf2-ros, ros-humble-urdf, ros-humble-visualization-msgs, ros-humble-ros-workspace
+Filename: ./ros-humble-cartographer-ros_2.0.9002-1jammy.20261106.194934_arm64.deb
+Size: 2528786
+MD5sum: 403fe6f827794dbf3353c6350eb76e2c
+SHA1: c8dc2a1383c36b6a41625e87041e5b9d7fd71398
+SHA256: e409cb05753489ccc7cd442016d3bad204ff2000c4efe24b4dddf4c576bf568d
+Section: misc
+Priority: optional
+Homepage: https://github.com/cartographer-project/cartographer_ros
+Description: Cartographer is a system that provides real-time simultaneous localization and mapping (SLAM) in 2D and 3D across multiple platforms and sensor configurations.
+ This package provides Cartographer's ROS integration.
+
+Package: ros-humble-cartographer-ros-msgs
+Version: 2.0.9002-1jammy.20261106.140708
+Architecture: arm64
+Maintainer: Chris Lalancette <clalancette@openrobotics.org>
+Installed-Size: 3552
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.3.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 11), ros-humble-fastcdr, ros-humble-builtin-interfaces, ros-humble-geometry-msgs, ros-humble-rosidl-default-runtime, ros-humble-std-msgs, ros-humble-ros-workspace
+Filename: ./ros-humble-cartographer-ros-msgs_2.0.9002-1jammy.20261106.140708_arm64.deb
+Size: 235098
+MD5sum: d692c0f53eeac509971780270e5d32d5
+SHA1: fdb43551da4c2b4c45b68f9739ad90093c10e2a4
+SHA256: f8092f1e84317235070b42b794af852b555d246612fa71956b98522fcae893a7
+Section: misc
+Priority: optional
+Homepage: https://github.com/cartographer-project/cartographer_ros
+Description: ROS messages for the cartographer_ros package.
+
+Package: ros-humble-pcl-conversions
+Version: 2.4.5-2jammy.20261106.185148
+Architecture: arm64
+Maintainer: Paul Bovbel <paul@bovbel.com>
+Installed-Size: 79
+Depends: libeigen3-dev, libpcl-common1.12, libpcl-dev, libpcl-io1.12, ros-humble-message-filters, ros-humble-pcl-msgs, ros-humble-rclcpp, ros-humble-sensor-msgs, ros-humble-std-msgs, ros-humble-ros-workspace
+Filename: ./ros-humble-pcl-conversions_2.4.5-2jammy.20261106.185148_arm64.deb
+Size: 13214
+MD5sum: 10b1d82b9013b93e7af850bcc2c361f8
+SHA1: 34c64ec2606758fbd5b6c8d5223f07b84e984073
+SHA256: 9c593ce6adb7ebf810fcf283ed0063f32e62d7020a66221ffeffaf728ef156f2
+Section: misc
+Priority: optional
+Homepage: http://wiki.ros.org/pcl_conversions
+Description: Provides conversions from PCL data types and ROS message types
+
+Package: ros-humble-pcl-msgs
+Version: 1.0.0-7jammy.20261106.143555
+Architecture: arm64
+Maintainer: Paul Bovbel <paul@bovbel.com>
+Installed-Size: 946
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.3.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 11), ros-humble-fastcdr, ros-humble-rosidl-default-runtime, ros-humble-sensor-msgs, ros-humble-std-msgs, ros-humble-ros-workspace
+Filename: ./ros-humble-pcl-msgs_1.0.0-7jammy.20261106.143555_arm64.deb
+Size: 84776
+MD5sum: 70bd1938c07771a6fd1fd089edbd9517
+SHA1: ddc60275c6f620cd60c7242ad602ebd0822c568b
+SHA256: b693862afc7d9f33e700b2887911b5c3ff6a6bf9c4153a6d09c41aa25de750c8
+Section: misc
+Priority: optional
+Homepage: http://wiki.ros.org/pcl_msgs
+Description: Package containing PCL (Point Cloud Library)-related ROS messages.
+
